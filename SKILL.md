@@ -1,6 +1,6 @@
 ---
-name: brief-your-ai
-description: Turn a vague request into a clear brief before starting work, so the AI does the right task first time. Use FIRST at the start of any non-trivial or underspecified task, including vague writing, post, website or document requests with no audience, facts or format given, and when a beginner does not know what context, constraints or examples to give an AI. Brief first, then hand to the specialist skill.
+name: brief-first
+description: Turn a vague request into a clear brief before starting work, so the AI does the right task first time. Use FIRST at the start of any non-trivial or underspecified task, including vague writing, post, website or document requests with no audience, facts or format given, and when a beginner does not know what context, constraints or examples to give an AI. Brief first, then hand to the specialist skill. Covers: Outcome; Context; Constraints; Examples. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -39,3 +39,71 @@ For any non-trivial task, establish these six things first. Pull what you can fr
 - Beginner: outcome + context + one example.
 - Intermediate: add constraints, format and approval gates.
 - Advanced: add source material, prior decisions, anti-examples, success criteria and a verification step for the result.
+
+## When to use this
+
+Use brief-first when fIRST at the start of any non-trivial or underspecified task, including vague writing, post, website or document requests with no audience, facts or format given, and when a beginner does not know what context, constraints or examples to give an AI. Brief first, then hand to the specialist skill. Do not use it as a substitute for the specialist skill that owns the actual task; this skill governs how the work is approached, checked and finished.
+
+
+## What, why, who, how
+
+**What:** Turn a vague request into a clear brief before starting work, so the AI does the right task first time.
+
+**Why:** The most common beginner mistake is asking for an outcome with no context, then blaming the AI for guessing. A good brief removes the guessing. Without this skill, the work usually fails in the predictable ways listed under anti-patterns, and the failure is discovered late, when fixing it costs the most.
+
+**Who:** Founders, builders, creators, freelancers and teams using an AI agent for this work, and the AI itself, which needs explicit guardrails instead of vibes. Beginners get a safe default path; experienced operators get a checklist that catches the step they would have skipped under time pressure.
+
+**How:** Follow the method in order: **Outcome; **Context; **Constraints; **Examples; **Format; **Approval gates; **Outcome; **Context; **Constraints; **Examples; **Format; **Approval gates. Each step produces evidence for the next; skipping a step is a decision that must be named, not an accident.
+
+**When:** Use it when fIRST at the start of any non-trivial or underspecified task, including vague writing, post, website or document requests with no audience, facts or format given, and when a beginner does not know what context, constraints or examples to give an AI. Brief first, then hand to the specialist skill. Earlier is cheaper: most corrections in this area cost ten times more after launch, sending, merging or publishing.
+
+**Where:** In the repo, document, thread or product surface where the work actually lives, so the next person or agent finds the evidence in context, not in a chat that scrolls away.
+
+**Why yes:** Because the cost is minutes of structure and the payoff is fewer reworks, fewer broken promises, and results another person can verify without trusting your memory.
+
+**Why not:** Do not apply it mechanically to trivial, reversible, low-stakes tasks where the overhead exceeds the risk, and do not let the checklist replace judgement: if reality contradicts the method, name the contradiction, adapt, and record why.
+
+## Diagram
+
+```mermaid
+flowchart TD
+    S0["Outcome"] --> S1["Context"] --> S2["Constraints"] --> S3["Examples"] --> S4["Format"] --> S5["Approval gates"]
+```
+
+Read the diagram top to bottom: each box must produce evidence the next box can rely on. If a box cannot be completed honestly, stop there and say what is missing instead of skipping ahead.
+
+## Worked example
+
+A realistic run looks like this, in order:
+
+1. **Outcome:** what finished looks like, and who it is for.
+2. **Context:** the real facts, background and prior decisions the work must respect. The user's own words and records outrank anything an AI said earlier.
+3. **Constraints:** budget, deadline, platform, length, language, what must not change.
+4. **Examples:** one good example to match, and if possible one bad example to avoid. Examples teach faster than adjectives.
+5. **Format:** structure, length and tone of the deliverable.
+6. **Approval gates:** which steps need the user's go before they happen, especially anything public, irreversible, paid or sent in their name.
+
+The output is not just the final artefact. It is the artefact plus the evidence trail: what was checked, what changed, what remains uncertain, and what the next owner should do.
+
+## Anti-patterns this prevents
+
+- Restate the brief in a few lines and get a yes before large or irreversible work. For small reversible work, state your assumptions in one line and proceed.
+- Never invent facts to fill a gap in the brief: no made-up achievements, numbers, dates, history or credentials. Mark the gap and ask, or leave it out.
+- Separate facts, assumptions, proposals and decisions in everything you produce. A beginner should always be able to see which is which.
+- When the user corrects you, treat the correction as a permanent rule for the task, not a one-time fix. Restate it back so they can see it landed.
+- Teach as you go, in one line: name the part of the brief that made the difference, so the user briefs better next time without a lecture.
+- Beginner: outcome + context + one example.
+- Intermediate: add constraints, format and approval gates.
+- Advanced: add source material, prior decisions, anti-examples, success criteria and a verification step for the result.
+
+## Finish checklist
+
+- [ ] Outcome
+- [ ] Context
+- [ ] Constraints
+- [ ] Examples
+- [ ] Format
+- [ ] Approval gates
+- [ ] Result verified against the original request, not against effort spent
+- [ ] Uncertainties and skipped checks named plainly
+- [ ] Next step and owner clear
